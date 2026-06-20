@@ -113,3 +113,13 @@ The frontend proxies API requests to `http://localhost:3001` during development.
 ## License
 
 MIT
+
+## Development Server Configuration
+
+The Vite development server is configured to:
+
+1. Run on port 3000
+2. Proxy API requests to the backend at `http://localhost:3001`
+3. Enable CORS handling during development
+
+This means you can make API calls to `/api/ping` from your React components, and they will be automatically proxied to the backend server.
